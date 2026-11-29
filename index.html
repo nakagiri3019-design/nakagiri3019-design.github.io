@@ -270,6 +270,22 @@
         <div class="note">サーバーを起動していないと「接続できません」になる。その時は先に <code>start_local.bat</code>。</div>
       </div>
       <div class="card dev">
+        <span class="pill dev">動作確認URL</span>
+        <div class="name">ローカル動作確認URL（Verdia）</div><div class="repo">localhost:8470</div>
+        <div class="desc">Verdia 8社のローカル版（明細PDFは MS明朝）。デスクトップの <code>start_verdia_local.bat</code> を起動してから開く。</div>
+        <div class="entries">
+          <a class="entry" href="http://localhost:8470/verdia-app/#home" target="_blank">アークラボ <span class="who">/verdia-app/</span></a>
+          <a class="entry" href="http://localhost:8470/eitoran-app/#home" target="_blank">エイトラン <span class="who">/eitoran-app/</span></a>
+          <a class="entry" href="http://localhost:8470/fstyle-app/#home" target="_blank">エフスタイル <span class="who">/fstyle-app/</span></a>
+          <a class="entry" href="http://localhost:8470/sys-app/#home" target="_blank">SYS <span class="who">/sys-app/</span></a>
+          <a class="entry" href="http://localhost:8470/levanta-app/#home" target="_blank">レバンタ <span class="who">/levanta-app/</span></a>
+          <a class="entry" href="http://localhost:8470/alesia-app/#home" target="_blank">アレシア <span class="who">/alesia-app/</span></a>
+          <a class="entry" href="http://localhost:8470/vaion-app/#home" target="_blank">バイオン <span class="who">/vaion-app/</span></a>
+          <a class="entry" href="http://localhost:8470/mentor-app/#home" target="_blank">メンター <span class="who">/mentor-app/</span></a>
+        </div>
+        <div class="note">起動していないと「接続できません」になる。停止は <code>stop_verdia_local.bat</code>。ローカル版の保存データは公開版と別（公開版・Firebase は読み書きしない）。公開版のデータを使うときは、公開版の管理画面で書き出したバックアップJSONを、ローカル版の管理画面 → 口座設定 →「復元」で読み込む。入口ページ <code>http://localhost:8470/</code></div>
+      </div>
+      <div class="card dev">
         <span class="pill dev">ヘルスチェック</span>
         <div class="name">PDFサーバー動作確認</div><div class="repo">localhost:8400</div>
         <div class="desc">明細PDFを生成する Flask サーバーの死活確認。</div>
