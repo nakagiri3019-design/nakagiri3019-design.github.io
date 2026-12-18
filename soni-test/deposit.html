@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#EEF1F5">
+<meta name="robots" content="noindex">
+<title>帯色テスト 円普通預金（テスト）</title>
+<link rel="manifest" href="./manifest.json">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { min-height: 100%; }
+  body { font-family: -apple-system, sans-serif; background: #D5DBE3; color: #1F2328; }
+  .app { max-width: 430px; min-height: 100vh; min-height: 100dvh; margin: 0 auto; background: linear-gradient(180deg, #EEF1F5 0%, #D5DBE3 100%);
+         padding: calc(48px + env(safe-area-inset-top)) 24px calc(110px + env(safe-area-inset-bottom)); }
+  h1 { font-size: 20px; margin-bottom: 16px; }
+  p, li { font-size: 14px; line-height: 1.8; }
+  ul { margin: 12px 0 0 18px; }
+  nav { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
+  nav a { padding: 10px 14px; border-radius: 10px; background: rgba(127,127,127,.18); color: inherit; text-decoration: none; font-size: 14px; }
+  .tabbar { position: fixed; left: 50%; bottom: 0; transform: translateX(-50%); width: 100%; max-width: 430px;
+            background: #fff; border-top: 1px solid #E5E7EB; height: calc(81px + env(safe-area-inset-bottom));
+            display: grid; place-items: center; color: #6B7280; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <h1>円普通預金（テスト）</h1>
+  <p>背景は上 #EEF1F5 → 下 #D5DBE3 です。</p>
+  <ul>
+    <li>上の帯の予想：#EEF1F5</li>
+    <li>下の帯の予想：#D5DBE3（manifest の theme_color）</li>
+    <li>safe-area-inset-bottom：<span id="sab">-</span></li>
+  </ul>
+  <nav>
+    <a href="./index.html">最初の画面</a>
+    <a href="./assets.html">ホーム（資産）</a>
+    <a href="./deposit.html">円普通預金</a>
+  </nav>
+</div>
+
+<script>
+  var d = document.createElement('div');
+  d.style.cssText = 'position:fixed;bottom:0;height:env(safe-area-inset-bottom);visibility:hidden';
+  document.body.appendChild(d);
+  document.getElementById('sab').textContent = d.getBoundingClientRect().height + 'px';
+</script>
+</body>
+</html>
