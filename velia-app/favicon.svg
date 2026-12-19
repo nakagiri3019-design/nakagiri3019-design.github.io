@@ -1,16 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0e3b2e"/><stop offset=".62" stop-color="#214b3f"/><stop offset="1" stop-color="#4a6c62"/>
-    </linearGradient>
-    <linearGradient id="lf" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#a9c40f"/><stop offset="1" stop-color="#d4e64a"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <path d="M0 380 C140 330 300 360 512 300 V400 Q512 512 400 512 H112 Q0 512 0 400Z" fill="#ffffff" opacity=".07"/>
-  <g transform="translate(256 248)">
-    <path d="M-150 150 C-150 -20 -40 -140 150 -150 C150 40 40 150 -150 150Z" fill="url(#lf)"/>
-    <path d="M-112 112 L92 -92" stroke="#0e3b2e" stroke-width="20" stroke-linecap="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254">
+  <!-- Velia のロゴ（ライムグリーンの帯 3 本）。素材 ChatGPT 画像 2026年12月20日 03_08_10.png の配置・色のまま -->
+  <rect width="1254" height="1254" rx="274" fill="#01442f"/>
+  <path transform="translate(370 248)" fill="#bfe428" d="M0 381L166 271L166 631L0 741ZM191 243L353 130L353 497L191 606ZM377 103L537 0L537 362L377 469Z"/>
 </svg>
